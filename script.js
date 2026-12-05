@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 function markCurrentPage() {
-  var page = window.location.pathname.split("/").pop() || "home.html";
+  var page = window.location.pathname.split("/").pop() || "index.html";
   var links = document.querySelectorAll("nav a");
 
   links.forEach(function (link) {
