@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="home">
+        <h1>Tax Calculator</h1>
+        <nav aria-label="Main navigation">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="account.html">Account</a>
+            <a href="research.html">Research</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main class="box-1">
+        <section class="box-2 wide" aria-labelledby="calculator-form-heading">
+            <h2 id="calculator-form-heading">Estimate your federal income tax</h2>
+            <p>Enter your taxable income and filing status, then press Calculate. Nothing you enter is saved.</p>
+            <form id="tax-form" novalidate>
+                <label for="income">Taxable income ($)</label>
+                <input type="text" id="income" inputmode="decimal" autocomplete="off" aria-describedby="income-error">
+                <p id="income-error" class="error" role="alert"></p>
+
+                <label for="filing-status">Filing status</label>
+                <select id="filing-status">
+                    <option value="single">Single</option>
+                    <option value="mfj">Married filing jointly</option>
+                    <option value="mfs">Married filing separately</option>
+                    <option value="hoh">Head of household</option>
+                </select>
+
+                <div class="button-row">
+                    <button type="submit">Calculate</button>
+                    <button type="reset">Clear</button>
+                </div>
+            </form>
+            <div id="results" aria-live="polite"></div>
+        </section>
+        <section class="box-2 wide faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <button type="button" class="faq-question" aria-expanded="false">Does a higher bracket mean all my income is taxed at that rate?</button>
+            <p class="faq-answer">No. Only the part of your taxable income inside a bracket is taxed at that bracket's rate. Income below it is still taxed at the lower rates.</p>
+            <button type="button" class="faq-question" aria-expanded="false">What is taxable income?</button>
+            <p class="faq-answer">Taxable income is the amount of income subject to tax after applicable adjustments and deductions. It is usually lower than the total you earned.</p>
+            <button type="button" class="faq-question" aria-expanded="false">What is the difference between a marginal rate and an effective rate?</button>
+            <p class="faq-answer">The marginal rate is the rate on your next dollar of taxable income. The effective rate is your total tax divided by your income, so it is usually lower.</p>
+            <button type="button" class="faq-question" aria-expanded="false">Is the result my actual tax bill?</button>
+            <p class="faq-answer">No. The calculator only applies the brackets to the income you enter. Credits, other taxes, and the rest of your tax situation can change what you owe.</p>
+        </section>
+        <section class="box-2" aria-labelledby="calculator-intro">
+            <h2 id="calculator-intro">Learn how a tax estimate works</h2>
+            <p>The calculator above applies the 2026 federal tax brackets to the taxable income you enter. This section explains how a federal income tax estimate is generally described.</p>
+            <p>Taxable income is income subject to tax after applicable adjustments and deductions. In a progressive tax system, different portions of taxable income may be taxed at different rates. A marginal tax rate is the rate that applies to the next portion of taxable income; it is not the rate applied to every dollar you earn.</p>
+            <p>Your final tax bill can depend on credits, deductions, filing status, and other details. For current rates and rules, use the official IRS resources on our <a href="research.html">Research page</a>. This page is for learning only and is not tax advice.</p>
+            <p>Your estimate appears on this page when you press Calculate. The <a href="calculatorResults.html">Calculator Results page</a> does not keep personal results.</p>
+        </section>
+    </main>
+     <footer class="box-1">
+        <p>Copyright &copy; CalcProsIT240</p>
+        <a href="#home">Top</a>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
