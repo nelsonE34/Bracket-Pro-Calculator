@@ -1,3 +1,19 @@
+async function getBrackets() {
+  if (window.location.protocol === "file:") {
+    return FALLBACK_BRACKETS;
+  }
+
+  try {
+    var response = await fetch("brackets.json");
+    if (!response.ok) {
+      throw new Error("Could not load brackets.json");
+    }
+    return await response.json();
+  } catch (error) {
+    return FALLBACK_BRACKETS;
+  }
+}
+
 document.addEventListener("DOMContentLoaded", function () {
   markCurrentPage();
   setFooterYear();
