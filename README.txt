@@ -61,7 +61,7 @@ Assigned role:
 
 
 ------------------------------------------------------------
-WEEK 13 UPDATE — Group Member Name (TASK 2: (Enter your new role title here))
+WEEK 13 UPDATE — Group Member Name (TASK 3: (Enter your new role title here))
 ------------------------------------------------------------
 
 Assigned role:
@@ -71,7 +71,7 @@ Assigned role:
 
 
 ------------------------------------------------------------
-WEEK 13 UPDATE — Group Member Name (TASK 2: (Enter your new role title here))
+WEEK 13 UPDATE — Group Member Name (TASK 4: (Enter your new role title here))
 ------------------------------------------------------------
 Assigned role:
 - (First name, Last name) — Title/role.
@@ -80,8 +80,10 @@ Assigned role:
 
 
 ------------------------------------------------------------
-WEEK 13 UPDATE — Group Member Name (TASK 2: (Enter your new role title here))
+WEEK 13 UPDATE — Sabirul Islam (TASK 5: Performance Optimization)
 ------------------------------------------------------------
 
 Assigned role:
-- (First name, Last name) — Title/role.
+- (Sabirul Islam) — Performance optimization
+1. Changed formatting of bracket-pro-workspace from png to WebP on index.html page.
+2. Added meta description to calculator.html
